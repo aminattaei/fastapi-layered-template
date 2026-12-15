@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "A practical FastAPI starter template using layered architecture"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = ["fastapi[standard]>=0.115", "pydantic>=2.10", "pydantic-settings>=2.7", "sqlalchemy>=2.0", "psycopg[binary]>=3.2", "alembic>=1.14"]
+dependencies = ["fastapi[standard]>=0.115", "pydantic[email]>=2.10", "pydantic-settings>=2.7", "sqlalchemy>=2.0", "psycopg[binary]>=3.2", "alembic>=1.14"]
 
 [dependency-groups]
 dev = ["pytest>=8.3", "httpx>=0.28", "ruff>=0.9"]
